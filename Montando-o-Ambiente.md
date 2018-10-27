@@ -1,5 +1,6 @@
 **O que é necessário**
 
+* JDK 8
 * Spring Tools Suit (STS) 2.0.4 (Release não testado com versões superiores)
 * Postgres Server 9.6 (precisa ser 9.6 por enquanto)
 * pgAdmin (versão mais nova)
