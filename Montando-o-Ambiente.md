@@ -10,3 +10,7 @@ Não temos o FLYWAY configurado, então para montar o ambiente será necessário
 
 O modelo ER está disponível abaixo: 
 ![](https://github.com/ipdec/sig/blob/master/docs/core/db/coredbER.jpg)
+
+O Projeto da API utiliza o JPAMODELGEN, para criação das classes de Consulta.
+Atentar para o PATH do repositório MAVEN que quase sempre vai ser diferente.
+![](https://github.com/ipdec/sig/blob/develop/docs/wiki/jpamodelgen.png)
