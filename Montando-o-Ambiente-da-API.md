@@ -5,6 +5,19 @@
 * Postgres Server 9.6 (precisa ser 9.6 por enquanto)
 * pgAdmin (versão mais nova)
 
+** Organização do GIT
+
+O branch MASTER será a release do projeto.
+Todo o código de desenvolvimento estará no branch DEVELOP, todos os desenvolvedores trabalharão com FORK do DEVELOP.
+
+* /ipdec/sig
+* * docs
+* * source
+
+Depois de fazer o pull
+
+
+**O banco de dados**
 Não temos o FLYWAY configurado, então para montar o ambiente será necessário restaurar o backup da base, do arquivo
 [https://github.com/ipdec/sig/blob/master/docs/core/db/coredb.backup](https://github.com/ipdec/sig/blob/master/docs/core/db/coredb.backup)
 
